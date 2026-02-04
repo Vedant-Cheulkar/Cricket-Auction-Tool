@@ -1,0 +1,17 @@
+{
+  "name": "cricket-auction-tool",
+  "version": "1.0.0",
+  "description": "Gharkul Premier League - Real-time Cricket Auction System",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["cricket", "auction", "mern", "socket.io"],
+  "author": "Vedant Cheulkar",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
